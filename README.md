@@ -1,5 +1,7 @@
 # 🌐 Developer Portfolio
 
+![Portfolio Preview](portfolio-preview.png)
+
 My personal developer portfolio website built using HTML and CSS.
 
 ## 🚀 Live Website
